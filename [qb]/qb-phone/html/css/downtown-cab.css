@@ -1,0 +1,188 @@
+.downtown-cab-app {
+  flex-direction: column;
+  
+  overflow: hidden;
+}
+
+/* Core app content above tabs */
+.cabapp-home {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Bottom tab bar like WhatsApp */
+.cab-tabs {
+    position: absolute;
+    bottom: 0; /* Touch the bottom of the phone screen */
+    left: 0;
+    right: 0;
+    height: 80px; /* Slightly taller than default for more space */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start; /* So tab items can be nudged upward */
+    background-color: #2a2a2a;
+    border-top: 1px solid #444;
+    z-index: 10;
+    padding-top: 10px; /* Gives room to lift icons slightly */
+}
+
+.cab-tab {
+    flex: 1;
+    text-align: center;
+    color: #ccc;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: background-color 0.2s ease, color 0.2s ease;
+    padding: 8px 0; /* Adjust padding for spacing */
+    margin-top: -8px; /* Slightly lift the icon above swipe area */
+    background-color: #2a2a2a;
+}
+
+.cab-tab.active {
+    background-color: #fbb61a;
+    color: #1e1e1e;
+}
+
+.cab-tab:not(.active):hover {
+    background-color: #333;
+}
+
+/* Font Awesome icon pointer fix */
+.cab-tab i {
+  pointer-events: none;
+}
+
+/* Header */
+.cab-header {
+    padding: 15px;
+    text-align: center;
+    background-color: #fab81b;
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-bottom: 1px solid #444;
+}
+
+/* Body */
+.cab-body {
+    flex: 1;
+    padding: 30px;
+    
+}
+
+.cab-body p {
+    margin: 10px 0;
+    color: #ddd;
+}
+
+/* Map Placeholder */
+#map {
+    width: 100%;
+    height: 200px;
+    background-color: #3a3a3a;
+    border-radius: 8px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+    border: 1px solid #555;
+}
+
+/* Footer */
+.cab-footer {
+    position: absolute;
+    bottom: 90px; /* Push above the cab-tabs (which are ~60px tall) */
+    left: 0;
+    right: 0;
+    padding: 10px 15px;
+    background-color: #2e2e2e;
+    text-align: center;
+    z-index: 9;
+}
+
+.pickup-button {
+    padding: 10px 20px;
+    background-color: #fab81b; /* Same orange as active tab */
+    color: #1e1e1e;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.pickup-button:hover {
+    background-color: #e67600;
+}
+
+.pickup-button:disabled {
+    background-color: #555;
+    color: #aaa;
+    cursor: not-allowed;
+    border: 1px solid #777;
+}
+
+.pickup-status-text {
+    color: #ccc;
+    font-size: 0.9rem;
+    margin-top: 8px;
+    text-align: center;
+}
+
+.driver-request {
+	background-color: #2e2e2e;
+	border: 1px solid #444;
+	border-radius: 8px;
+	padding: 12px;
+	margin: 10px 0;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	color: #f0f0f0;
+	
+    flex-direction: column;
+}
+
+.driver-request strong {
+	font-size: 1rem;
+}
+
+.accept-btn {
+	background-color: #fab81b;
+	border: none;
+	padding: 8px 12px;
+	border-radius: 5px;
+	color: #1e1e1e;
+	cursor: pointer;
+	font-weight: bold;
+	transition: background-color 0.2s ease;
+}
+
+.accept-btn:hover {
+	background-color: #e6a800;
+}
+
+#driver-requests-container {
+	padding-top:50px;
+    max-height: 300px; /* Adjust based on the number of requests you want visible at once */
+    overflow-y: auto;  /* Enables scrolling when content exceeds max-height */
+    padding: 10px;
+    margin-top: 10px;
+	
+	
+}
+
+.driver-tab-active #driver-requests-container {
+    position: absolute;
+    top: 100px; /* Adjust as needed to overlap the customer image */
+    z-index: 999; /* Ensures it appears above other elements */
+    background-color: rgba(255, 255, 255, 0.8); /* Optional: adds transparency to the background */
+    width: 100% /* Ensures the width fits within the container */
+}
+
+.request-info {
+	
+	display:grid;
+	align-content: center;
+	text-align: center;
+}

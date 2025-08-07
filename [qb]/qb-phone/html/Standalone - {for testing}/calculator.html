@@ -1,0 +1,29 @@
+<head>
+    <link rel="stylesheet" href="../css/calculator.css">
+    <title>Calculator</title>
+</head>
+<body>
+     <div id='calculator' class="calculator-app">
+        <input type="text" class="calculator-display" id="calculator-display" readonly>
+        <div id="calculator-keys">
+            <button class="calculator-btn calculator-btn-operator" onclick="appendToDisplay('+')">+</button>
+            <button class="calculator-btn" onclick="appendToDisplay('7')">7</button>
+            <button class="calculator-btn" onclick="appendToDisplay('8')">8</button>
+            <button class="calculator-btn" onclick="appendToDisplay('9')">9</button>
+            <button class="calculator-btn calculator-btn-operator" onclick="appendToDisplay('-')">-</button>
+            <button class="calculator-btn" onclick="appendToDisplay('4')">4</button>
+            <button class="calculator-btn" onclick="appendToDisplay('5')">5</button>
+            <button class="calculator-btn" onclick="appendToDisplay('6')">6</button>
+            <button class="calculator-btn calculator-btn-operator" onclick="appendToDisplay('*')">*</button>
+            <button class="calculator-btn" onclick="appendToDisplay('1')">1</button>
+            <button class="calculator-btn" onclick="appendToDisplay('2')">2</button>
+            <button class="calculator-btn" onclick="appendToDisplay('3')">3</button>
+            <button class="calculator-btn calculator-btn-operator" onclick="appendToDisplay('/')">/</button>
+            <button class="calculator-btn" onclick="appendToDisplay('0')">0</button>
+            <button class="calculator-btn" onclick="appendToDisplay('.')">.</button>
+            <button class="calculator-btn" onclick="calculateResult()">=</button>
+            <button class="calculator-btn calculator-btn-operator" onclick="clearDisplay()">C</button>
+        </div>   
+    </div>
+    <script src="../js/calculator.js"></script>
+</body>

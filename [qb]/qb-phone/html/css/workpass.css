@@ -1,0 +1,68 @@
+/* Main app wrapper */
+.workpass-app {
+    height: 100%;
+    width: 100%;
+    background: rgb(36, 36, 36);
+    overflow: hidden;
+}
+
+/* Workpass container - split vertically */
+#workpass {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;  /* key for top-middle-bottom */
+    align-items: center;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Header at top */
+.workpass-header {
+    width: 100%;
+    text-align: center;
+    margin-top: 2vh;
+}
+
+.workpass-header-text {
+    font-size: 2.2vh;
+    font-weight: bold;
+}
+
+/* Centered job info */
+.workpass-body {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.workpass-body p {
+    margin: 1vh 0;
+    font-size: 1.6vh;
+}
+
+/* Button pinned to bottom */
+.workpass-footer {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 2vh;
+}
+
+#wp-toggle-duty {
+    padding: 1vh 2vh;
+    background: #28a745;
+    border: none;
+    color: white;
+    font-size: 1.5vh;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s ease-in-out;
+}
+
+#wp-toggle-duty:hover {
+    background: #218838;
+}

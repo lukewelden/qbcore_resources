@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/2.2.9/purify.min.js" integrity="sha512-VOTFfd4vxPpuE98m9UQTN7j2N2/Blw44lZMhRTnZQqA2gOHq7Yvn5bdIDjjAZuFqqkDtppcjMW+dN3GYbhM94g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/moment@2.29.1/moment.min.js"></script>
+    <title>iPhone</title>
+
+    <!-- CSS File's -->
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="stylesheet" href="./css/bank.css">
+
+    <!-- CDN's -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script> <!-- JQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/emojionearea/3.4.2/emojionearea.min.js" integrity="sha512-hkvXFLlESjeYENO4CNi69z3A1puvONQV5Uh+G4TUDayZxSLyic5Kba9hhuiNLbHqdnKNMk2PxXKm0v7KDnWkYA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script> <!-- Bootstrap -->
+    <script src="https://code.jquery.com/color/jquery.color-2.2.0.min.js" integrity="sha256-aSe2ZC5QeunlL/w/7PsVKmV+fa0eDbmybn/ptsKHR6I=" crossorigin="anonymous"></script> <!-- Color CDN -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"> 
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/clipboard.js/2.0.8/clipboard.min.js" ></script> <!-- Clipboard.js -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/emojionearea/3.4.2/emojionearea.min.css" integrity="sha512-vEia6TQGr3FqC6h55/NdU3QSM5XR6HSl5fW71QTKrgeER98LIMGwymBVM867C1XHIkYD9nMTfWK2A0xcodKHNA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous"> <!-- Bootstrap -->
+	
+</head>
+    <body style="background-color: transparent !important";>
+        <div id="popup">
+            <div class="popupclass">
+                <div id="close"></div>
+            </div>
+        </div>
+        <div class="container disableSelection">
+            <img src="./img/iphone-16.png" class="phone-frame">
+            <div class="phone-container phone-background">
+                <!-- Phone Header -->
+                <div class="phone-header">
+                    <!--<div id="phone-server">QBCore</div>
+                    <div id="player-id">1</div>-->
+                    <div id="phone-time">08:05</div>
+                    <div id="phone-icons">
+                        <i class="fas fa-signal" id="phone-signal" data-toggle="tooltip" data-placement="left" title="5G"></i>
+                        <i class="fas fa-battery-three-quarters" id="phone-battery"></i>
+                    </div>
+					<div class="dynamic-island""></div>
+                </div>
+
+                <!-- Phone Notification -->
+                <div class="phone-notification-container">
+                    <div class="notification-icon"></div>
+                    <div class="notification-title"></div>
+                    <div class="notification-text"></div>
+                </div>
+
+                <!-- Home Applications -->
+                <div class="phone-applications">
+                    <div class="phone-footer-applications">
+                        <div class="phone-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="1"></div>
+                        <div class="phone-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="2"></div>
+                        <div class="phone-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="3"></div>
+                        <div class="phone-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="4"></div>
+                    </div>
+
+                    <div class="phone-home-applications">
+                        <div class="phone-application main-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="5"></div>
+                        <div class="phone-application main-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="6"></div>
+                        <div class="phone-application main-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="7"></div>
+                        <div class="phone-application main-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="8"></div>
+
+                        <div class="phone-application main-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="9"></div>
+                        <div class="phone-application main-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="10"></div>
+                        <div class="phone-application main-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="11"></div>
+                        <div class="phone-application main-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="12"></div>
+
+                        <div class="phone-application main-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="13"></div>
+                        <div class="phone-application main-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="14"></div>
+                        <div class="phone-application main-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="15"></div>
+                        <div class="phone-application main-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="16"></div>
+
+                        <div class="phone-application main-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="17"></div>
+                        <div class="phone-application main-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="18"></div>
+                        <div class="phone-application main-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="20"></div>
+                        <div class="phone-application main-application" data-toggle="tooltip" data-placement="bottom" title="" data-appslot="19"></div>
+                    </div>
+                </div>
+
+
+                <!-- Unread Alerts -->
+                <!-- <div class="app-unread-alerts">1</div> -->
+
+                <!-- Container for all application's -->
+                <div class="phone-application-container">
+
+                    <div class="bank-app">
+                        <div class="bank-app-loading">
+                            <img src="../html/img/apps/bank-logo.png" class="qbank-logo">
+                            <span id="qbank-text">Bank</span>
+                        </div>
+                        <div class="bank-app-loaded">
+                            <div class="bank-app-header">
+                                <div data-headertype="accounts" class="bank-app-header-button bank-app-header-button-selected"> <i class="fas fa-align-left"></i> <p>Accounts</p> </div>
+                                <div data-headertype="invoices" class="bank-app-header-button"> <i class="fas fa-file-invoice"></i> <p>Invoices</p> </div>
+                            </div>
+
+                            <div class="bank-app-accounts">
+                                <div class="bank-app-account">
+                                    <div class="bank-app-account-title">Account</div>
+                                    <!-- <div class="bank-app-account-number" id="iban-account">NL01QBBA012341234123</div> -->
+                                    <input type="text" class="bank-app-account-number" id="iban-account" readonly spellcheck="false">
+                                    <div class="bank-app-account-balance">&#36; 5000,00</div>
+                                </div>
+
+                                <div class="bank-app-account-actions">
+                                    <i id="transfer-money" class="fas fa-exchange-alt bank-app-account-action-transfer"></i>
+                                </div>
+                            </div>
+
+                            <div class="bank-app-transfer">
+                                <div class="bank-app-transfer-header">Transfer Money</div>
+
+                                <i class="bank-transfer-iban-icon fas fa-credit-card"></i>
+                                <input type="text" id="bank-transfer-iban" class="bank-transfer-input" required spellcheck="false">
+                                <i class="bank-transfer-mycontacts-icon fas fa-address-book"></i>
+
+                                <i class="bank-transfer-amount-icon fas fa-dollar-sign"></i>
+                                <input type="number" min="0" oninput="this.value = Math.abs(this.value)" id="bank-transfer-amount" class="bank-transfer-input" required spellcheck="false">
+
+                                <div class="bank-app-transfer-buttons">
+                                    <div class="bank-app-transfer-button" id="accept-transfer">Transfer</div>
+                                    <div class="bank-app-transfer-button" id="cancel-transfer">Cancel</div>
+                                </div>
+                            </div>
+
+                            <div class="bank-app-invoices">
+                                <div class="bank-app-invoices-list">
+                                    <!-- <div class="bank-app-invoice"> <div class="bank-app-invoice-title">Betaalverzoek <span style="font-size: 1vh; color: gray;">(Afzender: 0612345678)</span></div> <div class="bank-app-invoice-amount">&#36; 5000,-</div> <div class="bank-app-invoice-buttons"> <i class="fas fa-check-circle pay-invoice"></i> <i class="fas fa-times-circle decline-invoice"></i> </div> </div> -->
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bank-app-my-contacts">
+                            <div class="bank-app-my-contacts-header">My Contacts</div>
+                            <div class="bank-app-my-contacts-list-header">
+                                <input type="text" id="bank-app-my-contact-search" placeholder="Contact name" spellcheck="false">
+                            </div>
+                            <div class="bank-app-my-contacts-list">
+                                <!-- <div class="bank-app-my-contact"> <div class="bank-app-my-contact-firstletter">P</div> <div class="bank-app-my-contact-name">Pieter Post</div> </div> -->
+                            </div>
+                            <div class="bank-app-my-contacts-list-back">Return</div>
+                        </div>
+                    </div>
+					
+					
+					        <!-- JavaScript File's -->
+        <script src="./js/config.js"></script>
+        <script src="./js/app.js"></script>
+        <script src="./js/settings.js"></script>
+        <script src="./js/phone.js"></script>
+        <script src="./js/twitter.js"></script>
+        <script src="./js/bank.js"></script>
+        <script src="./js/whatsapp.js"></script>
+        <script src="./js/garage.js"></script>
+        <script src="./js/mail.js"></script>
+        <script src="./js/meos.js"></script>
+        <script src="./js/crypto.js"></script>
+        <script src="./js/racing.js"></script>
+        <script src="./js/houses.js"></script>
+        <script src="./js/lawyers.js"></script>
+        <script src="./js/qstore.js"></script>
+        <script src="./js/trucker.js"></script>
+        <script src="./js/gallery.js"></script>
+        <script src="./js/camera.js"></script>
+		
+		<!-- custom javascript files -->
+		<script src="./js/workpass.js"></script>
+		<script src="./js/downtown-cab.js"></script>
+		<script src="./js/lswp.js"></script>
+		
+		<!-- scroll bar customisations -->
+		<script src="path/to/slimscroll.min.js"></script>
+		
+        <script type="text/javascript">$('#whatsapp-openedchat-message').emojioneArea({inline: true, searchPosition: "bottom", shortnames: true})</script>
+        <!-- <script type="text/javascript">$('#tweet-new-message').emojioneArea({pickerPostion: 'bottom' ,inline: true, shortnames: true})</script> -->
+
+
+
+    </body>
+</html>
+
+
